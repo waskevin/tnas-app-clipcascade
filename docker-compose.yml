@@ -1,9 +1,6 @@
 services:
   clipcascade:
-    image: 
-sathvikrao/clipcascade
-:
-3.5.0
+    image: sathvikrao/clipcascade:3.5.0
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
