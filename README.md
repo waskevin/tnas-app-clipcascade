@@ -17,6 +17,8 @@ ClipCascade 是一个可在自有 NAS 上运行的容器应用。
 - linux/amd64（x86_64）
 - linux/arm64（aarch64）
 
+Web 端口为 8230，用户数据库持久化到容器 `/database`。
+
 镜像版本固定为 3.5.0，不使用 latest。发布前应分别在 amd64 与 arm64 节点完成镜像拉取和启动检查。
 
 ## Docker 运行示例

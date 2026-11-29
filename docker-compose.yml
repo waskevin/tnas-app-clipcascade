@@ -2,5 +2,10 @@ services:
   clipcascade:
     image: sathvikrao/clipcascade:3.5.0
     restart: unless-stopped
+    ports:
+      - "8230:8230"
     environment:
       TZ: Asia/Shanghai
+      CC_PORT: "8230"
+    volumes:
+      - ./database:/database
