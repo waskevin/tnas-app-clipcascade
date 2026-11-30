@@ -47,7 +47,6 @@ docker run -d --name clipcascade --restart unless-stopped -e TZ=Asia/Shanghai sa
 - 上游：https://github.com/Sathvik-Rao/ClipCascade
 - 镜像：https://hub.docker.com/r/sathvikrao/clipcascade
 
-
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
